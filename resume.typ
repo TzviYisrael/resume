@@ -139,7 +139,7 @@
   [
 
 == PROFILE
-Third-year Computer Science student specializing in system-level development and hardware-software integration. Experienced in C programming, real-time data processing, and multi-threaded architectures. Strong background in building complex technical systems, from embedded IoT solutions to high-performance renderers.
+4th-year Computer Science student specializing in system-level development and hardware-software integration. Experienced in C programming, real-time data processing, and multi-threaded architectures. Strong background in building complex technical systems, from embedded IoT solutions to high-performance renderers.
 
 == EDUCATION
 *BSc. Computer Science* #h(1fr) 2023–2026 (Expected) \
