@@ -106,14 +106,13 @@
   )
   #v(1fr)
 ]
-
 // =====================================
-// Resume Content - Tailored for Annapurna Labs (AWS)
+// Resume Content - Game Developer / Nitro Studios
 // =====================================
 
 #resume(
   name: "TZVI YISRAEL BEN DAVID",
-  role: "COMPUTER SCIENCE STUDENT / DEVELOPER",
+  role: "GAME DEVELOPER / CS STUDENT",
   contact: (
     location: "Jerusalem, IL",
     email: "tzvi1000000@gmail.com",
@@ -122,15 +121,20 @@
     linkedin: "linkedin.com/in/tzviysraelbendavid"
   ),
   skills: (
-    "C / C++",
-    "Assembly (x86)",
-    "Linux Systems",
-    "Python",
-    "Java",
-    "ESP32 & Embedded Systems",
-    "Data Structures & Algorithms",
-    "Multi-threading",
-    "Git"
+    [*Design*],
+    [Game Design, Systems & Level Design],
+    [Balancing, Playtesting & Iteration],
+    [],
+    [*Game Dev*],
+    [Godot 4.x, 2D/3D, Shaders],
+    [Mobile Export (Android)],
+    [],
+    [*Programming Languages*],
+    [GDScript, C/C++, Python, Java],
+    [],
+    [*Art & Tools*],
+    [3D Modeling (Blender)],
+    [Git, LLM-assisted Development]
   ),
   languages: (
     "Hebrew - Native",
@@ -139,12 +143,13 @@
   [
 
 == PROFILE
-4th-year Computer Science student specializing in system-level development and hardware-software integration. Experienced in C programming, real-time data processing, and multi-threaded architectures. Strong background in building complex technical systems, from embedded IoT solutions to high-performance renderers.
+Self-taught programmer since age 15 with a love of making games, now a 4th-year Computer Science student and solo Godot developer. I designed and built three original games from scratch spanning roguelike survival, cozy sim and fast-paced battler genres. I iterate on mechanics, balance and feel through playtesting and I model my own 3D art. Fast learner who takes ownership from prototype to polished playable build, excited by live games and building for millions of players.
 
 == EDUCATION
 *BSc. Computer Science* #h(1fr) 2023–2026 (Expected) \
 Lev Academic Center, Jerusalem \
-- Relevant Coursework: Operating Systems, Computer Architecture,\ C/C++ Programming.
+- Relevant Coursework in Algorithms, 3D Graphics, \
+Data Structures and OOP.
 
 == EXPERIENCE
 *C Programming Instructor* #h(1fr) 2024 – 2025 \
@@ -153,17 +158,17 @@ _The Cyber Education Center_
 - Guided students through debugging and technical communication for complex programming concepts.
 
 == PROJECTS
-*Multi-threaded 3D Renderer (Java)* #h(1fr) 2024 \
-- Developed a high-performance renderer with lighting simulation and custom model support.
-- Optimized performance using multi-threading to handle intensive mathematical computations.
+*Runes of Survival – Roguelike Survival with Jigsaw-Puzzle Spellcraft (Godot 4.6)* #h(1fr) 2026 \
+- Designed a roguelike survival game fused with jigsaw-puzzle spellcraft where players slot rune pieces into spell shapes to build custom combos, tuned for replayability and build variety.
+- Built it in GDScript with data-driven spells, procedural rune generation and persistent saves, working with LLM-assisted development tools.
 
-*Hybrid Tracking System (Hackathon Winner)* #h(1fr) 2024 \
-- Built a system combining camera streams with RFID sensors to localize objects in 3D space.
-- Integrated real-time data from multiple hardware inputs using Python.
-- Awarded *“Most Technically Complex”* project.
+*The Tower of Arcane Arts – Cozy Demon-Summoning Simulator (Godot 4.6)* #h(1fr) 2025 – 2026 \
+- Designed a cozy summoning fantasy where players draw ink circles, arrange ritual items and discover demons through experimentation, built for discovery and atmosphere rather than combat.
+- Built it as a 2D/3D mix with GPU ink drawing and JSON-driven content, including self-modeled 3D tower assets.
 
-*Embedded Stopwatch (ESP32)* #h(1fr) 2026 \
-- Implemented a baby feeding stopwatch system using ESP32 and OLED hardware, focusing on low-level logic.
+*Wiz – Fast-Paced Magic Fighting Game (Godot 3.x)* #h(1fr) 2024 \
+- Designed fast skill-based duels where players draw spell patterns under pressure with slow-mo casting, using a 10-spell kit built for mind games and counterplay.
+- Balanced it across 7 versioned builds driven by playtesting, in a portrait mobile layout.
 
 == MILITARY SERVICE
 *Infantry Soldier, Givati Brigade* #h(1fr) 2019–2021 \
